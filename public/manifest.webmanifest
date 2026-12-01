@@ -1,0 +1,22 @@
+{
+  "name": "game-parlour",
+  "short_name": "Parlour",
+  "description": "Game Parlour — Ludo, WHOT!, Snakes & Ladders, Ayo, Drafts, Connect Four, Dominoes and Chess. Play solo, pass-and-play, or online with friends.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#141527",
+  "theme_color": "#141527",
+  "categories": ["games", "entertainment", "social"],
+  "icons": [
+    { "src": "/pwa-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/pwa-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Play Ludo", "url": "/ludo" },
+    { "name": "Play Chess", "url": "/chess" }
+  ]
+}
